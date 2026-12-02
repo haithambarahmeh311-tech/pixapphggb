@@ -304,7 +304,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupAlbumArtCorners() {
-        val radiusPx = 16f * resources.displayMetrics.density
+        val radiusPx = 12f * resources.displayMetrics.density
         albumArtView.outlineProvider = object : ViewOutlineProvider() {
             override fun getOutline(view: View, outline: Outline) {
                 outline.setRoundRect(0, 0, view.width, view.height, radiusPx)
@@ -568,7 +568,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun showAlbumArtPlaceholder() {
-        val padPx = (20 * resources.displayMetrics.density).toInt()
+        val padPx = (10 * resources.displayMetrics.density).toInt()
         albumArtView.setPadding(padPx, padPx, padPx, padPx)
         albumArtView.scaleType = ImageView.ScaleType.CENTER_INSIDE
         albumArtView.setImageResource(R.drawable.ic_album_placeholder)
