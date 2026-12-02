@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:keepScreenOn="true">
+
+    <!-- Fullscreen subtle Spider Web background -->
+    <com.pixelbeat.player.SpiderWebBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:keepScreenOn="true"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="10dp">
+
+        <!-- Left area: Full-size 24x24 LED Matrix Display -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:paddingTop="14dp"
+            android:paddingEnd="26dp">
+
+            <com.pixelbeat.player.LedMatrixView
+                android:id="@+id/ledMatrixView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_led_frame"
+                android:keepScreenOn="true"
+                android:padding="10dp" />
+        </FrameLayout>
+
+        <!-- Right area: Large Centered Album Art, Track Info & Spider-Man Controls -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.15"
+            android:paddingStart="26dp">
+
+            <!-- Centered Album Art, Track Metadata & Transport Controls -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/albumArtView"
+                    android:layout_width="128dp"
+                    android:layout_height="128dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="@drawable/bg_album_art"
+                    android:contentDescription="@string/cd_album_art"
+                    android:padding="20dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_album_placeholder" />
+
+                <TextView
+                    android:id="@+id/songTitleText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:text="@string/no_active_media_title"
+                    android:textColor="@color/text_primary"
+                    android:textSize="17sp" />
+
+                <TextView
+                    android:id="@+id/artistNameText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:ellipsize="end"
+                    android:fontFamily="sans-serif"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:text="@string/no_active_media_subtitle"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+
+                <Button
+                    android:id="@+id/permissionButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_permission_button"
+                    android:fontFamily="sans-serif-medium"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="@string/grant_notification_access"
+                    android:textAllCaps="false"
+                    android:textColor="@color/icon_dark"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+
+                <!-- Transport Controls: Previous, Play/Pause, Next -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/previousButton"
+                        android:layout_width="46dp"
+                        android:layout_height="46dp"
+                        android:background="@drawable/bg_control_button"
+                        android:contentDescription="@string/cd_previous"
+                        android:padding="11dp"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_skip_previous" />
+
+                    <ImageButton
+                        android:id="@+id/playPauseButton"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="@drawable/bg_play_button"
+                        android:contentDescription="@string/cd_play"
+                        android:padding="15dp"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_play" />
+
+                    <ImageButton
+                        android:id="@+id/nextButton"
+                        android:layout_width="46dp"
+                        android:layout_height="46dp"
+                        android:background="@drawable/bg_control_button"
+                        android:contentDescription="@string/cd_next"
+                        android:padding="11dp"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_skip_next" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Bottom-Right Compact 4x Headset Screen Lock Setup/Status Chip -->
+            <Button
+                android:id="@+id/headsetLockButton"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:layout_gravity="bottom|end"
+                android:background="@drawable/bg_lock_chip"
+                android:fontFamily="sans-serif-medium"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:text="@string/headset_lock_setup_admin"
+                android:textAllCaps="false"
+                android:textColor="@color/accent_amber"
+                android:textSize="10sp" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- Top-Center Pixel Clock, Battery, Hanging Web & Animated Pixel Spider -->
+    <com.pixelbeat.player.PixelStatusHudView
+        android:id="@+id/pixelStatusHud"
+        android:layout_width="196dp"
+        android:layout_height="118dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="6dp" />
+</FrameLayout>

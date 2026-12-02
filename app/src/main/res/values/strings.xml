@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PixelBeat</string>
+    <string name="notification_listener_label">PixelBeat Media Display</string>
+    <string name="permission_required_title">Notification Access Needed</string>
+    <string name="permission_required_subtitle">Allow access to read Anghami &amp; active media</string>
+    <string name="grant_notification_access">Enable Notification Access</string>
+    <string name="no_active_media_title">Waiting for Music</string>
+    <string name="no_active_media_subtitle">Start playing in Anghami or another player</string>
+    <string name="unknown_track">Unknown Track</string>
+    <string name="unknown_artist">Unknown Artist</string>
+    <string name="cd_album_art">Album cover</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_next">Next track</string>
+    <string name="device_admin_label">PixelBeat Screen Lock</string>
+    <string name="device_admin_description">Allows PixelBeat to turn off the screen and lock the device when you press the headset button 4 times.</string>
+    <string name="device_admin_explanation">Allow PixelBeat to turn off the screen when pressing the headset button 4 times.</string>
+    <string name="accessibility_service_label">PixelBeat 4x Headset Lock</string>
+    <string name="accessibility_service_description">Detects 4 quick presses on your headset button to lock the screen while keeping 1-3 presses working for music.</string>
+    <string name="headset_lock_setup_admin">4x Lock: Step 1/2</string>
+    <string name="headset_lock_setup_accessibility">4x Lock: Step 2/2</string>
+    <string name="headset_lock_setup_single">Setup 4x Lock</string>
+    <string name="headset_lock_active">4x Lock ON</string>
+    <string name="headset_lock_toast_accessibility">Enable PixelBeat 4x Headset Lock in Accessibility</string>
+    <string name="headset_lock_toast_active">Press headset button 4 times to lock screen</string>
+    <string name="headset_lock_toast_missing_admin">Tap 4x Lock button to grant screen lock permission</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="@color/surface_play_button_pressed" />
+                    <stroke android:width="2dp" android:color="@color/icon_dark" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/ic_web_overlay_red" />
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="@color/surface_play_button" />
+                    <stroke android:width="2dp" android:color="@color/spider_ring_white" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/ic_web_overlay_red" />
+        </layer-list>
+    </item>
+</selector>

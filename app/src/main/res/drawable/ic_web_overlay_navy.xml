@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Subtle spider-web spokes & inner ring for Previous/Next suit-navy buttons -->
+    <path
+        android:pathData="M24,3 L24,45 M3,24 L45,24 M9,9 L39,39 M39,9 L9,39"
+        android:strokeColor="#48293D6B"
+        android:strokeWidth="1.1" />
+    <path
+        android:pathData="M24,11 Q30,14 34,14 Q34,19 37,24 Q34,29 34,34 Q30,34 24,37 Q18,34 14,34 Q14,29 11,24 Q14,19 14,14 Q18,14 24,11 Z"
+        android:strokeColor="#44293D6B"
+        android:strokeWidth="1.0" />
+</vector>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="60"
+    android:viewportHeight="60">
+    <!-- Subtle black spider-web spokes & rings etched onto the crimson button -->
+    <path
+        android:pathData="M30,3 L30,57 M3,30 L57,30 M11,11 L49,49 M49,11 L11,49"
+        android:strokeColor="#4408090C"
+        android:strokeWidth="1.2" />
+    <path
+        android:pathData="M30,12 Q38,16 43,17 Q44,24 48,30 Q44,36 43,43 Q38,44 30,48 Q22,44 17,43 Q16,36 12,30 Q16,24 17,17 Q22,16 30,12 Z"
+        android:strokeColor="#3808090C"
+        android:strokeWidth="1.1" />
+    <path
+        android:pathData="M30,20 Q34,22 37,23 Q38,26 40,30 Q38,34 37,37 Q34,38 30,40 Q26,38 23,37 Q22,34 20,30 Q22,26 23,23 Q26,22 30,20 Z"
+        android:strokeColor="#3808090C"
+        android:strokeWidth="1.0" />
+</vector>

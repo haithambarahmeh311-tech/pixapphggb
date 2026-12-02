@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#A31426</color>
+    <color name="surface_panel">#13141A</color>
+    <color name="surface_button">#111C38</color>
+    <color name="surface_button_pressed">#1A2B54</color>
+    <color name="surface_play_button">#EF233C</color>
+    <color name="surface_play_button_pressed">#C8182E</color>
+    <color name="stroke_subtle">#2A2D39</color>
+    <color name="spider_red">#EF233C</color>
+    <color name="spider_red_dark">#7A0C1A</color>
+    <color name="spider_navy">#111C38</color>
+    <color name="spider_navy_pressed">#1C2D57</color>
+    <color name="spider_ring_white">#F4F4F7</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#FAD2D7</color>
+    <color name="accent_amber">#FFB020</color>
+    <color name="icon_dark">#0A0A0D</color>
+    <color name="icon_white">#FFFFFF</color>
+</resources>
